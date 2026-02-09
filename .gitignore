@@ -2,3 +2,10 @@ Chittorgarh-ipo-scraper/data/
 Chittorgarh-ipo-scraper/logs/
 Chittorgarh-ipo-scraper/session/
 Chittorgarh-ipo-scraper/logos/
+
+data/
+*.json
+*.png
+*.jpeg
+*.jpg
+*.pyc
